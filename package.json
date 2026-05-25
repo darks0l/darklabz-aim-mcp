@@ -1,0 +1,29 @@
+{
+  "name": "darklabz-aim-mcp",
+  "version": "0.1.0",
+  "private": false,
+  "description": "AIM-only MCP server for DarkLabz AIM",
+  "type": "module",
+  "bin": {
+    "darklabz-aim-mcp": "src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "dev": "node src/index.mjs",
+    "check": "node --check src/index.mjs",
+    "smoke": "node --input-type=module -e \"import('./src/index.mjs').then(()=>setTimeout(()=>process.exit(0),500)).catch(err=>{console.error(err);process.exit(1)})\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darks0l/darklabz-aim-mcp.git"
+  },
+  "homepage": "https://github.com/darks0l/darklabz-aim-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/darks0l/darklabz-aim-mcp/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  }
+}
